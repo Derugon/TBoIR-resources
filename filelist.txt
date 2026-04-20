@@ -22732,6 +22732,7 @@ resources/gfx/cutscenes/credits_page8.png
 resources/gfx/cutscenes/credits_page8b.png
 resources/gfx/cutscenes/credits_page9.png
 resources/gfx/cutscenes/credits_page9b.png
+resources/gfx/cutscenes/credits_page_2b.png
 resources/gfx/cutscenes/epilogue.anm2
 resources/gfx/cutscenes/epilogue.srt
 resources/gfx/cutscenes/epilogue1.png
@@ -27468,6 +27469,8 @@ resources/gfx/ui/pausescreen_mystuff.anm2
 resources/gfx/ui/pausescreen_mystuff.png
 resources/gfx/ui/pausescreen_small.anm2
 resources/gfx/ui/pausescreen_small.png
+resources/gfx/ui/platformicons.anm2
+resources/gfx/ui/platformicons.png
 resources/gfx/ui/poof_white.png
 resources/gfx/ui/popup.png
 resources/gfx/ui/popup_beige.png
@@ -27636,6 +27639,61 @@ resources/items.xml
 resources/items_metadata.xml
 resources/locusts.xml
 resources/minibosses.xml
+resources/minigames/gfx/font.png
+resources/minigames/gfx/gamemask.png
+resources/minigames/horizontalrunner/gfx/background.png
+resources/minigames/horizontalrunner/gfx/effects.anm2
+resources/minigames/horizontalrunner/gfx/effects.png
+resources/minigames/horizontalrunner/gfx/isaac.anm2
+resources/minigames/horizontalrunner/gfx/isaac.png
+resources/minigames/horizontalrunner/gfx/objects.anm2
+resources/minigames/horizontalrunner/gfx/objects.png
+resources/minigames/horizontalrunner/gfx/pickups.anm2
+resources/minigames/horizontalrunner/gfx/pickups.png
+resources/minigames/horizontalrunner/gfx/projectiles.anm2
+resources/minigames/horizontalrunner/gfx/projectiles.png
+resources/minigames/horizontalrunner/sfx/boss_death.wav
+resources/minigames/horizontalrunner/sfx/boss_hit.wav
+resources/minigames/horizontalrunner/sfx/boss_move.wav
+resources/minigames/horizontalrunner/sfx/boss_shoot.wav
+resources/minigames/horizontalrunner/sfx/boss_spawn.wav
+resources/minigames/horizontalrunner/sfx/brain_death.wav
+resources/minigames/horizontalrunner/sfx/brain_hit.wav
+resources/minigames/horizontalrunner/sfx/brain_spawn.wav
+resources/minigames/horizontalrunner/sfx/coin_dime.wav
+resources/minigames/horizontalrunner/sfx/coin_nickel.wav
+resources/minigames/horizontalrunner/sfx/coin_penny.wav
+resources/minigames/horizontalrunner/sfx/deathtone.wav
+resources/minigames/horizontalrunner/sfx/ene_hit.wav
+resources/minigames/horizontalrunner/sfx/ene_shoot.wav
+resources/minigames/horizontalrunner/sfx/explode.wav
+resources/minigames/horizontalrunner/sfx/explode2.wav
+resources/minigames/horizontalrunner/sfx/explode3.wav
+resources/minigames/horizontalrunner/sfx/explode4.wav
+resources/minigames/horizontalrunner/sfx/fly_death.wav
+resources/minigames/horizontalrunner/sfx/fly_death3.wav
+resources/minigames/horizontalrunner/sfx/fly_shoot.wav
+resources/minigames/horizontalrunner/sfx/fly_spawn.wav
+resources/minigames/horizontalrunner/sfx/game_restart.wav
+resources/minigames/horizontalrunner/sfx/game_start.wav
+resources/minigames/horizontalrunner/sfx/hit_bullet.wav
+resources/minigames/horizontalrunner/sfx/horfpuke_spawn.wav
+resources/minigames/horizontalrunner/sfx/horf_death.wav
+resources/minigames/horizontalrunner/sfx/horf_hit.wav
+resources/minigames/horizontalrunner/sfx/horf_spawn.wav
+resources/minigames/horizontalrunner/sfx/isaac_die.wav
+resources/minigames/horizontalrunner/sfx/isaac_hurt.wav
+resources/minigames/horizontalrunner/sfx/isaac_shoot.wav
+resources/minigames/horizontalrunner/sfx/isaac_shoot2.wav
+resources/minigames/horizontalrunner/sfx/isaac_shoot3.wav
+resources/minigames/horizontalrunner/sfx/move.wav
+resources/minigames/horizontalrunner/sfx/mulliboom_death.wav
+resources/minigames/horizontalrunner/sfx/mulliboom_spawn.wav
+resources/minigames/horizontalrunner/sfx/poky_hit.wav
+resources/minigames/horizontalrunner/sfx/poky_spawn.wav
+resources/minigames/horizontalrunner/sfx/poop_death.wav
+resources/minigames/horizontalrunner/sfx/poop_hit.wav
+resources/minigames/horizontalrunner/sfx/poop_spawn.wav
 resources/music.xml
 resources/music/afterbirth/burning basement guitar layer_04.ogg
 resources/music/afterbirth/burning basement intro silent.ogg
@@ -29562,6 +29620,9 @@ resources/sfx/worm spit 3.wav
 resources/sfx/yolisten_chime.wav
 resources/sfx/zombie walker kid 2.wav
 resources/sfx/zombie walker kid.wav
+resources/shaders/basic_colored.vs
+resources/shaders/basic_colored_textured.vs
+resources/shaders/basic_textured.vs
 resources/shaders/bg.fs
 resources/shaders/bg.vs
 resources/shaders/bloom.fs
@@ -29572,6 +29633,8 @@ resources/shaders/colormod.fs
 resources/shaders/colormod.vs
 resources/shaders/coloroffset.fs
 resources/shaders/coloroffset.vs
+resources/shaders/coloroffset_attr.fs
+resources/shaders/coloroffset_attr.vs
 resources/shaders/coloroffset_champion.fs
 resources/shaders/coloroffset_champion.vs
 resources/shaders/coloroffset_dogma.fs
