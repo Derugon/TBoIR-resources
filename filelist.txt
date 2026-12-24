@@ -17801,6 +17801,7 @@ resources/gfx/1000.197_dead bird.anm2
 resources/gfx/1000.198_generic tracer.anm2
 resources/gfx/1000.199_ultra death scythe.anm2
 resources/gfx/1000.203_spawn pentagram.anm2
+resources/gfx/1000.206_zodiac icon.anm2
 resources/gfx/101.000_daddy long legs.anm2
 resources/gfx/101.001_triachnid.anm2
 resources/gfx/102.000_isaac (final boss).anm2
@@ -19480,6 +19481,7 @@ resources/gfx/characters/costumes/character_009_edenhair51.png
 resources/gfx/characters/costumes/character_009_edenhair52.png
 resources/gfx/characters/costumes/character_009_edenhair53.png
 resources/gfx/characters/costumes/character_009_edenhair54.png
+resources/gfx/characters/costumes/character_009_edenhair55.png
 resources/gfx/characters/costumes/character_009_edenhair6.png
 resources/gfx/characters/costumes/character_009_edenhair7.png
 resources/gfx/characters/costumes/character_009_edenhair8.png
@@ -26080,6 +26082,66 @@ resources/gfx/promo/gfuel/ui/stage/nightmare_g7.png
 resources/gfx/promo/gfuel/ui/stage/nightmare_g8.png
 resources/gfx/promo/gfuel/ui/stage/nightmare_g9.png
 resources/gfx/promo/gfuel/very_good_missile.png
+resources/gfx/promo/xmas/002.000_snowball tear.anm2
+resources/gfx/promo/xmas/002.002_ornament tear.anm2
+resources/gfx/promo/xmas/1000.087_snow particle.anm2
+resources/gfx/promo/xmas/1000.207_snowball poof.anm2
+resources/gfx/promo/xmas/1000.208_ornament particle.anm2
+resources/gfx/promo/xmas/894.000_xmas present.anm2
+resources/gfx/promo/xmas/960.010_xmas tree.anm2
+resources/gfx/promo/xmas/backdrop/14_lthe drowned caves2floor.png
+resources/gfx/promo/xmas/backdrop/14_lthe drowned cavesfloor.png
+resources/gfx/promo/xmas/backdrop/14_the drowned caves.png
+resources/gfx/promo/xmas/backdrop/14_the drowned caves2.png
+resources/gfx/promo/xmas/backdrop/14_the drowned caves2_nfloor.png
+resources/gfx/promo/xmas/backdrop/14_the drowned caves_nfloor.png
+resources/gfx/promo/xmas/backdrop/controls.anm2
+resources/gfx/promo/xmas/backdrop/controls.png
+resources/gfx/promo/xmas/backdrop/xmas_details.anm2
+resources/gfx/promo/xmas/backdrop/xmas_details.png
+resources/gfx/promo/xmas/bosses/classic/boss_082_krampus.png
+resources/gfx/promo/xmas/characters/costumes/character_009_edenhair55.png
+resources/gfx/promo/xmas/characters/costumes/costume_105x_giantcell.png
+resources/gfx/promo/xmas/characters/costumes/costume_105x_giantcell_black.png
+resources/gfx/promo/xmas/characters/costumes/costume_105x_giantcell_blue.png
+resources/gfx/promo/xmas/characters/costumes/costume_105x_giantcell_green.png
+resources/gfx/promo/xmas/characters/costumes/costume_105x_giantcell_grey.png
+resources/gfx/promo/xmas/characters/costumes/costume_105x_giantcell_red.png
+resources/gfx/promo/xmas/characters/costumes/costume_105x_giantcell_white.png
+resources/gfx/promo/xmas/characters/costumes/costume_118_toughlove.png
+resources/gfx/promo/xmas/characters/costumes/costume_118_toughlove_black.png
+resources/gfx/promo/xmas/characters/costumes/costume_118_toughlove_blue.png
+resources/gfx/promo/xmas/characters/costumes/costume_118_toughlove_green.png
+resources/gfx/promo/xmas/characters/costumes/costume_118_toughlove_grey.png
+resources/gfx/promo/xmas/characters/costumes/costume_118_toughlove_red.png
+resources/gfx/promo/xmas/characters/costumes/costume_118_toughlove_white.png
+resources/gfx/promo/xmas/effects/effect_002_snow_poof.png
+resources/gfx/promo/xmas/effects/effect_033_ornamentgibs.png
+resources/gfx/promo/xmas/familiar/familiar_127_pointycandycane.png
+resources/gfx/promo/xmas/familiar/familiar_436_eggnog.png
+resources/gfx/promo/xmas/familiar/familiar_minisaac_elf.png
+resources/gfx/promo/xmas/familiar/familiar_other_82_stocking.png
+resources/gfx/promo/xmas/grid/grid_poop_1.png
+resources/gfx/promo/xmas/grid/grid_poop_2.png
+resources/gfx/promo/xmas/items/collectibles/collectibles_150_xmaslove.png
+resources/gfx/promo/xmas/items/collectibles/collectibles_362_stocking.png
+resources/gfx/promo/xmas/items/collectibles/collectibles_436_eggnog.png
+resources/gfx/promo/xmas/items/collectibles/collectibles_530_naughtylist.png
+resources/gfx/promo/xmas/items/collectibles/collectibles_544_pointycandycane.png
+resources/gfx/promo/xmas/items/collectibles/collectibles_658_northpole.png
+resources/gfx/promo/xmas/items/pick ups/pickup_005_chests.png
+resources/gfx/promo/xmas/items/pick ups/pickup_005_chests_coinslot.png
+resources/gfx/promo/xmas/ornament_shot.png
+resources/gfx/promo/xmas/snow_particle.png
+resources/gfx/promo/xmas/tears_snowball.png
+resources/gfx/promo/xmas/ui/death items.anm2
+resources/gfx/promo/xmas/ui/death items.png
+resources/gfx/promo/xmas/ui/main menu/logo.png
+resources/gfx/promo/xmas/ui/main menu/titlemenu.png
+resources/gfx/promo/xmas/ui/main menu/titlemenu_2.png
+resources/gfx/promo/xmas/ui/main menu/titlemenu_3.png
+resources/gfx/promo/xmas/xmas_present.png
+resources/gfx/promo/xmas/xmas_tree.png
 resources/gfx/puke_bullets.png
 resources/gfx/pupula_tears.png
 resources/gfx/razor_shot.png
@@ -27883,6 +27945,10 @@ resources/music/repentance/echoes of mom twisted v2.ogg
 resources/music/repentance/echoes of mom.ogg
 resources/music/repentance/echoes reverse.ogg
 resources/music/repentance/end end end vo.ogg
+resources/music/repentance/events/xmas/crusade christmas 2026.ogg
+resources/music/repentance/events/xmas/diptera sonata christmas 2026 loop.ogg
+resources/music/repentance/events/xmas/infanticide christmas 2026 loop.ogg
+resources/music/repentance/events/xmas/title screen xmas 2026 loop.ogg
 resources/music/repentance/gehenna heavy.ogg
 resources/music/repentance/gehenna.ogg
 resources/music/repentance/genesis retake light intro.ogg
